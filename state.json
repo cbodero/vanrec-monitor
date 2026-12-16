@@ -11,6 +11,17 @@
         "threshold": 3
       }
     },
+    "652102": {
+      "method": "playwright",
+      "name": "Stay Safe for Youth",
+      "openings": 16,
+      "rule": {
+        "alert_mode": "crossing",
+        "availability_pattern": "\\b(\\d+)\\s+openings?\\s+remaining\\b",
+        "minimum_openings": 0,
+        "threshold": 3
+      }
+    },
     "652553": {
       "method": "playwright",
       "name": "Mandarin Lessons - Go Chinese 1",
