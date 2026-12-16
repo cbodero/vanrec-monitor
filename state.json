@@ -1,4 +1,16 @@
 {
-  "version": 1,
-  "courses": {}
+  "courses": {
+    "652553": {
+      "method": "playwright",
+      "name": "Mandarin Lessons - Go Chinese 1",
+      "openings": 7,
+      "rule": {
+        "alert_mode": "crossing",
+        "availability_pattern": "\\b(\\d+)\\s+openings?\\s+remaining\\b",
+        "minimum_openings": 0,
+        "threshold": 5
+      }
+    }
+  },
+  "version": 1
 }
