@@ -1,6 +1,6 @@
 [
   {
-    "name": "Vancouver activity 652553",
+    "name": "Mandarin Lessons - Go Chinese 1",
     "url": "https://anc.ca.apm.activecommunities.com/vancouver/activity/search/detail/652553?onlineSiteId=0&from_original_cui=true",
     "enabled": true,
     "threshold": 5,
@@ -8,5 +8,25 @@
     "alert_mode": "crossing",
     "fetch_method": "auto",
     "initial_openings": 7
+  },
+  {
+    "name": "Dog Awareness & Safety with Marnie (6-9 yrs)",
+    "url": "https://anc.ca.apm.activecommunities.com/vancouver/activity/search/detail/649025?onlineSiteId=0&from_original_cui=true",
+    "enabled": true,
+    "threshold": 3,
+    "minimum_openings": 0,
+    "alert_mode": "crossing",
+    "fetch_method": "auto",
+    "initial_openings": null
+  },
+  {
+    "name": "Stay Safe for Youth",
+    "url": "https://anc.ca.apm.activecommunities.com/vancouver/activity/search/detail/652102?onlineSiteId=0&from_original_cui=true",
+    "enabled": true,
+    "threshold": 3,
+    "minimum_openings": 0,
+    "alert_mode": "crossing",
+    "fetch_method": "auto",
+    "initial_openings": null
   }
 ]
