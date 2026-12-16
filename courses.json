@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Vancouver activity 652553",
+    "url": "https://anc.ca.apm.activecommunities.com/vancouver/activity/search/detail/652553?onlineSiteId=0&from_original_cui=true",
+    "enabled": true,
+    "threshold": 5,
+    "minimum_openings": 0,
+    "alert_mode": "crossing",
+    "fetch_method": "auto",
+    "initial_openings": 7
+  }
+]
