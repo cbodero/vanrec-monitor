@@ -25,7 +25,7 @@
     "652553": {
       "method": "playwright",
       "name": "Mandarin Lessons - Go Chinese 1",
-      "openings": 7,
+      "openings": 6,
       "rule": {
         "alert_mode": "crossing",
         "availability_pattern": "\\b(\\d+)\\s+openings?\\s+remaining\\b",
